@@ -4,7 +4,7 @@ Este repositório faz parte do desafio proposto no curso de Power BI Analyst da 
 
 O foco do desafio é desenvolver habilidades práticas em modelagem, design de dashboards, navegação entre páginas e utilização de segmentadores e botões.
 
-🚀 Objetivo do Desafio
+ Objetivo do Desafio
 
 Criar um relatório completo usando a base sample financials, aplicando:
 
@@ -17,8 +17,6 @@ Botões de navegação
 Indicadores e alternância de visuais
 
 Duas páginas de relatório
-
-Publicação no Power BI Service
 
 Organização do repositório no GitHub
 
@@ -76,3 +74,4 @@ README completo (este arquivo)
 Esse projeto foi essencial para reforçar conceitos fundamentais do Power BI, como modelagem, experiência do usuário e construção de visuais dinâmicos.
 
 Agradecimento especial à DIO.ME e à Klabin pelo conteúdo de alta qualidade 👏
+
